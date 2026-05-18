@@ -2547,10 +2547,12 @@ const unit6WordsBook6 = [
         function escapeAttr(str) { return str.replace(/&/g, '&amp;').replace(/"/g, '&quot;'); }
 
         function init() {
+            currentBookId = selectBook.value;
+            currentUnitId = selectUnit.value;
             bindEvents();
             loadCurrentWordList();
             applyMode("cn2en");
-        }
+}
         init();
     </script>
 </body>
